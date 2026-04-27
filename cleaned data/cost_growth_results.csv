@@ -1,0 +1,187 @@
+year,type,scenario,cost_per_mile,cost_per_trip,annual_riders_m,pax_per_vrm
+2024,car,Low growth (reform + EV transition),1.32,10.56,,
+2025,car,Low growth (reform + EV transition),1.3346,10.6768,,
+2026,car,Low growth (reform + EV transition),1.3494,10.7954,,
+2027,car,Low growth (reform + EV transition),1.3645,10.9158,,
+2028,car,Low growth (reform + EV transition),1.3798,11.0381,,
+2029,car,Low growth (reform + EV transition),1.3953,11.1622,,
+2030,car,Low growth (reform + EV transition),1.411,11.2882,,
+2031,car,Low growth (reform + EV transition),1.427,11.4161,,
+2032,car,Low growth (reform + EV transition),1.4433,11.546,,
+2033,car,Low growth (reform + EV transition),1.4597,11.6778,,
+2034,car,Low growth (reform + EV transition),1.4765,11.8117,,
+2035,car,Low growth (reform + EV transition),1.4934,11.9475,,
+2036,car,Low growth (reform + EV transition),1.5107,12.0854,,
+2037,car,Low growth (reform + EV transition),1.5282,12.2254,,
+2038,car,Low growth (reform + EV transition),1.5459,12.3675,,
+2039,car,Low growth (reform + EV transition),1.564,12.5117,,
+2040,car,Low growth (reform + EV transition),1.5823,12.6581,,
+2041,car,Low growth (reform + EV transition),1.6008,12.8066,,
+2042,car,Low growth (reform + EV transition),1.6197,12.9574,,
+2043,car,Low growth (reform + EV transition),1.6388,13.1104,,
+2044,car,Low growth (reform + EV transition),1.6582,13.2658,,
+2045,car,Low growth (reform + EV transition),1.6779,13.4234,,
+2046,car,Low growth (reform + EV transition),1.6979,13.5833,,
+2047,car,Low growth (reform + EV transition),1.7182,13.7457,,
+2048,car,Low growth (reform + EV transition),1.7388,13.9104,,
+2049,car,Low growth (reform + EV transition),1.7597,14.0776,,
+2050,car,Low growth (reform + EV transition),1.7809,14.2473,,
+2051,car,Low growth (reform + EV transition),1.8024,14.4194,,
+2052,car,Low growth (reform + EV transition),1.8243,14.5941,,
+2053,car,Low growth (reform + EV transition),1.8464,14.7714,,
+2054,car,Low growth (reform + EV transition),1.8689,14.9513,,
+2024,car,Base growth (current trends),1.32,10.56,,
+2025,car,Base growth (current trends),1.3507,10.806,,
+2026,car,Base growth (current trends),1.3823,11.0582,,
+2027,car,Base growth (current trends),1.4146,11.3168,,
+2028,car,Base growth (current trends),1.4478,11.582,,
+2029,car,Base growth (current trends),1.4817,11.854,,
+2030,car,Base growth (current trends),1.5166,12.1329,,
+2031,car,Base growth (current trends),1.5524,12.4189,,
+2032,car,Base growth (current trends),1.589,12.7122,,
+2033,car,Base growth (current trends),1.6266,13.013,,
+2034,car,Base growth (current trends),1.6652,13.3216,,
+2035,car,Base growth (current trends),1.7048,13.6381,,
+2036,car,Base growth (current trends),1.7453,13.9627,,
+2037,car,Base growth (current trends),1.787,14.2958,,
+2038,car,Base growth (current trends),1.8297,14.6375,,
+2039,car,Base growth (current trends),1.8735,14.988,,
+2040,car,Base growth (current trends),1.9185,15.3476,,
+2041,car,Base growth (current trends),1.9646,15.7166,,
+2042,car,Base growth (current trends),2.0119,16.0952,,
+2043,car,Base growth (current trends),2.0605,16.4837,,
+2044,car,Base growth (current trends),2.1103,16.8824,,
+2045,car,Base growth (current trends),2.1614,17.2915,,
+2046,car,Base growth (current trends),2.2139,17.7113,,
+2047,car,Base growth (current trends),2.2678,18.1422,,
+2048,car,Base growth (current trends),2.3231,18.5844,,
+2049,car,Base growth (current trends),2.3798,19.0383,,
+2050,car,Base growth (current trends),2.438,19.5042,,
+2051,car,Base growth (current trends),2.4978,19.9825,,
+2052,car,Base growth (current trends),2.5592,20.4734,,
+2053,car,Base growth (current trends),2.6222,20.9774,,
+2054,car,Base growth (current trends),2.6868,21.4948,,
+2024,car,High growth (inflation + sprawl),1.32,10.56,,
+2025,car,High growth (inflation + sprawl),1.3674,10.9396,,
+2026,car,High growth (inflation + sprawl),1.4168,11.3344,,
+2027,car,High growth (inflation + sprawl),1.4681,11.7449,,
+2028,car,High growth (inflation + sprawl),1.5215,12.1719,,
+2029,car,High growth (inflation + sprawl),1.577,12.6162,,
+2030,car,High growth (inflation + sprawl),1.6348,13.0784,,
+2031,car,High growth (inflation + sprawl),1.6949,13.5593,,
+2032,car,High growth (inflation + sprawl),1.7575,14.0598,,
+2033,car,High growth (inflation + sprawl),1.8226,14.5807,,
+2034,car,High growth (inflation + sprawl),1.8904,15.1229,,
+2035,car,High growth (inflation + sprawl),1.9609,15.6873,,
+2036,car,High growth (inflation + sprawl),2.0344,16.275,,
+2037,car,High growth (inflation + sprawl),2.1109,16.8869,,
+2038,car,High growth (inflation + sprawl),2.1905,17.5241,,
+2039,car,High growth (inflation + sprawl),2.2735,18.1878,,
+2040,car,High growth (inflation + sprawl),2.3599,18.8791,,
+2041,car,High growth (inflation + sprawl),2.4499,19.5992,,
+2042,car,High growth (inflation + sprawl),2.5437,20.3495,,
+2043,car,High growth (inflation + sprawl),2.6414,21.1313,,
+2044,car,High growth (inflation + sprawl),2.7433,21.946,,
+2045,car,High growth (inflation + sprawl),2.8494,22.7951,,
+2046,car,High growth (inflation + sprawl),2.96,23.6802,,
+2047,car,High growth (inflation + sprawl),3.0753,24.6028,,
+2048,car,High growth (inflation + sprawl),3.1956,25.5646,,
+2049,car,High growth (inflation + sprawl),3.3209,26.5675,,
+2050,car,High growth (inflation + sprawl),3.4517,27.6133,,
+2051,car,High growth (inflation + sprawl),3.588,28.704,,
+2052,car,High growth (inflation + sprawl),3.7302,29.8416,,
+2053,car,High growth (inflation + sprawl),3.8785,31.0282,,
+2054,car,High growth (inflation + sprawl),4.0333,32.2662,,
+2024,transit,No investment (status quo),,18.0463,4.885,1.08
+2025,transit,No investment (status quo),,18.5202,4.909,1.084
+2026,transit,No investment (status quo),,19.0091,4.934,1.088
+2027,transit,No investment (status quo),,19.5133,4.959,1.091
+2028,transit,No investment (status quo),,20.0334,4.983,1.095
+2029,transit,No investment (status quo),,20.5697,5.008,1.098
+2030,transit,No investment (status quo),,21.1228,5.033,1.102
+2031,transit,No investment (status quo),,21.6931,5.059,1.105
+2032,transit,No investment (status quo),,22.281,5.084,1.108
+2033,transit,No investment (status quo),,22.8872,5.109,1.111
+2034,transit,No investment (status quo),,23.5122,5.135,1.114
+2035,transit,No investment (status quo),,24.1564,5.16,1.117
+2036,transit,No investment (status quo),,24.8205,5.186,1.12
+2037,transit,No investment (status quo),,25.505,5.212,1.122
+2038,transit,No investment (status quo),,26.2106,5.238,1.125
+2039,transit,No investment (status quo),,26.9379,5.264,1.127
+2040,transit,No investment (status quo),,27.6874,5.291,1.13
+2041,transit,No investment (status quo),,28.4599,5.317,1.132
+2042,transit,No investment (status quo),,29.256,5.344,1.134
+2043,transit,No investment (status quo),,30.0764,5.371,1.136
+2044,transit,No investment (status quo),,30.9218,5.397,1.138
+2045,transit,No investment (status quo),,31.7931,5.424,1.14
+2046,transit,No investment (status quo),,32.6909,5.452,1.142
+2047,transit,No investment (status quo),,33.616,5.479,1.144
+2048,transit,No investment (status quo),,34.5693,5.506,1.146
+2049,transit,No investment (status quo),,35.5515,5.534,1.148
+2050,transit,No investment (status quo),,36.5636,5.561,1.15
+2051,transit,No investment (status quo),,37.6064,5.589,1.151
+2052,transit,No investment (status quo),,38.6808,5.617,1.153
+2053,transit,No investment (status quo),,39.7879,5.645,1.154
+2054,transit,No investment (status quo),,40.9285,5.673,1.156
+2024,transit,Tier 2 urban (Detroit metro only),,18.0463,4.885,1.08
+2025,transit,Tier 2 urban (Detroit metro only),,17.1347,5.056,1.172
+2026,transit,Tier 2 urban (Detroit metro only),,16.4461,5.233,1.257
+2027,transit,Tier 2 urban (Detroit metro only),,15.9243,5.416,1.337
+2028,transit,Tier 2 urban (Detroit metro only),,15.5313,5.606,1.412
+2029,transit,Tier 2 urban (Detroit metro only),,12.9543,5.802,1.483
+2030,transit,Tier 2 urban (Detroit metro only),,12.7774,6.005,1.548
+2031,transit,Tier 2 urban (Detroit metro only),,12.6588,6.215,1.61
+2032,transit,Tier 2 urban (Detroit metro only),,12.5893,6.433,1.667
+2033,transit,Tier 2 urban (Detroit metro only),,12.5621,6.66,1.721
+2034,transit,Tier 2 urban (Detroit metro only),,12.5718,6.898,1.771
+2035,transit,Tier 2 urban (Detroit metro only),,12.614,7.146,1.818
+2036,transit,Tier 2 urban (Detroit metro only),,12.6855,7.407,1.862
+2037,transit,Tier 2 urban (Detroit metro only),,12.7836,7.679,1.903
+2038,transit,Tier 2 urban (Detroit metro only),,12.906,7.964,1.942
+2039,transit,Tier 2 urban (Detroit metro only),,13.0511,8.262,1.978
+2040,transit,Tier 2 urban (Detroit metro only),,13.2175,8.574,2.011
+2041,transit,Tier 2 urban (Detroit metro only),,13.404,8.901,2.043
+2042,transit,Tier 2 urban (Detroit metro only),,13.6097,9.244,2.072
+2043,transit,Tier 2 urban (Detroit metro only),,13.8338,9.6,2.1
+2044,transit,Tier 2 urban (Detroit metro only),,14.0759,9.969,2.126
+2045,transit,Tier 2 urban (Detroit metro only),,14.3353,10.353,2.15
+2046,transit,Tier 2 urban (Detroit metro only),,14.6119,10.752,2.172
+2047,transit,Tier 2 urban (Detroit metro only),,14.9053,11.166,2.194
+2048,transit,Tier 2 urban (Detroit metro only),,15.2154,11.596,2.213
+2049,transit,Tier 2 urban (Detroit metro only),,15.542,12.042,2.232
+2050,transit,Tier 2 urban (Detroit metro only),,15.8851,12.506,2.249
+2051,transit,Tier 2 urban (Detroit metro only),,16.2448,12.987,2.265
+2052,transit,Tier 2 urban (Detroit metro only),,16.6211,13.487,2.28
+2053,transit,Tier 2 urban (Detroit metro only),,17.0141,14.007,2.295
+2054,transit,Tier 2 urban (Detroit metro only),,17.4239,14.546,2.308
+2024,transit,Full two-tier system,,18.0463,4.885,1.08
+2025,transit,Full two-tier system,,15.4721,5.154,1.297
+2026,transit,Full two-tier system,,13.807,5.437,1.498
+2027,transit,Full two-tier system,,10.7647,5.736,1.682
+2028,transit,Full two-tier system,,10.0731,6.052,1.851
+2029,transit,Full two-tier system,,9.5697,6.384,2.007
+2030,transit,Full two-tier system,,9.1996,6.736,2.15
+2031,transit,Full two-tier system,,8.9279,7.106,2.282
+2032,transit,Full two-tier system,,8.7314,7.497,2.404
+2033,transit,Full two-tier system,,8.5941,7.92,2.515
+2034,transit,Full two-tier system,,8.5045,8.377,2.618
+2035,transit,Full two-tier system,,8.4544,8.872,2.712
+2036,transit,Full two-tier system,,8.4376,9.409,2.799
+2037,transit,Full two-tier system,,8.4492,9.991,2.879
+2038,transit,Full two-tier system,,8.4858,10.623,2.953
+2039,transit,Full two-tier system,,8.5444,11.31,3.021
+2040,transit,Full two-tier system,,8.6228,12.056,3.083
+2041,transit,Full two-tier system,,8.7194,12.868,3.14
+2042,transit,Full two-tier system,,8.8326,13.753,3.193
+2043,transit,Full two-tier system,,8.9614,14.699,3.242
+2044,transit,Full two-tier system,,9.1049,15.709,3.286
+2045,transit,Full two-tier system,,9.2622,16.789,3.327
+2046,transit,Full two-tier system,,9.433,17.943,3.365
+2047,transit,Full two-tier system,,9.6166,19.177,3.4
+2048,transit,Full two-tier system,,9.8128,20.495,3.432
+2049,transit,Full two-tier system,,10.0212,21.904,3.461
+2050,transit,Full two-tier system,,10.2417,23.41,3.488
+2051,transit,Full two-tier system,,10.4742,25.02,3.513
+2052,transit,Full two-tier system,,10.7184,26.74,3.536
+2053,transit,Full two-tier system,,10.9745,28.578,3.557
+2054,transit,Full two-tier system,,11.2425,30.543,3.577

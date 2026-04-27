@@ -1,0 +1,10 @@
+metric,value
+XGBoost test R²,0.918
+XGBoost test MAE ($/trip),0.7
+XGBoost 5-fold CV R² mean,0.821
+XGBoost 5-fold CV R² std,0.141
+K-means k,3
+K-means final inertia,see model
+High viability corridors,Detroit ↔ Ann Arbor
+Medium viability corridors,"Woodward Ave, Grand River Ave"
+Low viability corridors,"Detroit ↔ Lansing, Lansing ↔ Grand Rapids, Detroit ↔ Flint, Michigan Ave, Gratiot Ave, Telegraph Rd"

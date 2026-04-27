@@ -1,0 +1,24 @@
+metric,value
+Annual miles,15000.0
+Depreciation ($/yr),4680.0
+Financing ($/yr),1332.0
+Insurance — Michigan ($/yr),3236.0
+License/Reg/Taxes — Michigan ($/yr),1524.0
+Fuel — Michigan ($/yr),1599.0
+Maintenance — Michigan ($/yr),1216.0
+Total individual visible ($/yr),13587.0
+Total individual visible ($/mi),0.9058
+Infrastructure subsidy ($/yr),842.4545454545455
+Infrastructure subsidy ($/mi),0.05616363636363637
+Time value — commute ($/yr),3688.1442191557776
+Time value — other travel ($/yr),1491.5315934065932
+Total time value ($/yr),5179.675812562371
+TOTAL ALL-IN ($/yr),19609.13035801692
+TOTAL ALL-IN ($/mi),1.307275357201128
+Michigan median HH income,72389.0
+Michigan hourly income,34.802403846153844
+VOT personal commute ($/hr),17.401201923076922
+Avg one-way commute (min),25.433720512820514
+Michigan VMT 2023 (billion miles),110.0
+Highway subsidy 2023 ($M),6178.0
+Subsidy as % of total highway spending,69.32226211849192

@@ -1,0 +1,15 @@
+metric,value
+Base case NPV ($B),-34.78
+Median NPV ($B),-35.07
+Mean NPV ($B),-35.95
+5th percentile NPV ($B),-49.38
+95th percentile NPV ($B),-25.29
+P(NPV > 0),0.0
+Median breakeven year,None
+P(breakeven within 30yr),0.0
+Median transit NPV ($B),-35.07
+Median highway NPV ($B),-12.84
+Total capital ($B),12.87
+Year-1 annual riders,4884839
+Base discount rate,0.05
+N simulations,10000
